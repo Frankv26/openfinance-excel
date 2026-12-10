@@ -1,0 +1,20 @@
+[theme]
+primaryColor = "#0B7B69"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F8"
+textColor = "#152C42"
+font = "sans serif"
+
+[server]
+address = "127.0.0.1"
+port = 8503
+maxUploadSize = 5
+enableCORS = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
