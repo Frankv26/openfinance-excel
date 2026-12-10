@@ -1,5 +1,7 @@
-streamlit>=1.40,<2
-pandas>=2.2,<3
-openpyxl>=3.1.5,<4
-numpy-financial==1.0.0
-pytest>=8,<10
+-c constraints-tested.txt
+# Direct runtime dependencies pinned to versions exercised for v0.3.0.
+streamlit==1.68.0
+pandas==2.3.3
+openpyxl==3.1.5
+defusedxml==0.7.1
+altair==6.3.0

@@ -1,0 +1,14 @@
+{
+  "configuration": {
+    "server.address": "127.0.0.1",
+    "server.port": 8503,
+    "server.enableCORS": true,
+    "server.enableXsrfProtection": true,
+    "browser.gatherUsageStats": false,
+    "client.toolbarMode": "minimal"
+  },
+  "health_status": 200,
+  "health_body": "ok",
+  "root_status": 200,
+  "html_received": true
+}
